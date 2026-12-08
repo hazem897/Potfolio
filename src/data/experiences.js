@@ -19,12 +19,5 @@ export const experiences = [
     company: 'Saiket Systems',
     place: 'Télétravail · Inde',
     text: 'Analyse exploratoire avec Python, étude du churn client, suivi des KPI et traduction des résultats analytiques en recommandations commerciales exploitables.'
-  },
-  {
-    period: 'Juil. 2025 — Août 2025',
-    title: 'Stage en développement web',
-    company: 'Librairie Sagesse',
-    place: 'Médenine, Tunisie',
-    text: 'Développement d’une application de gestion en PHP, HTML, CSS et JavaScript, connectée à MySQL avec opérations CRUD.'
   }
 ];

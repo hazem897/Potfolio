@@ -46,7 +46,7 @@ function useCounter(target, duration = 1500) {
 
 export default function About() {
   const { dict } = useLanguage();
-  const ref1 = useCounter('04');
+  const ref1 = useCounter('03');
   const ref2 = useCounter('15+');
   const ref3 = useCounter('2026', 1800);
 
@@ -90,7 +90,7 @@ export default function About() {
 
             <div className="metrics">
               <div className="metric-card">
-                <strong ref={ref1}>04</strong>
+                <strong ref={ref1}>03</strong>
                 <span>{dict.about.metrics.experiences}</span>
               </div>
               <div className="metric-card">

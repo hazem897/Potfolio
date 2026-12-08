@@ -61,13 +61,6 @@ export const translations = {
           company: 'Saiket Systems',
           place: 'Télétravail · Inde',
           text: 'Analyse exploratoire avec Python, étude du churn client, suivi des KPI et traduction des résultats analytiques en recommandations commerciales exploitables.'
-        },
-        {
-          period: 'Juil. 2025 — Août 2025',
-          title: 'Stage en développement web',
-          company: 'Librairie Sagesse',
-          place: 'Médenine, Tunisie',
-          text: 'Développement d’une application de gestion en PHP, HTML, CSS et JavaScript, connectée à MySQL avec opérations CRUD.'
         }
       ]
     },
@@ -229,13 +222,6 @@ export const translations = {
           company: 'Saiket Systems',
           place: 'Remote · India',
           text: 'Exploratory data analysis using Python, customer churn analysis, KPI tracking, and translating statistical findings into actionable business recommendations.'
-        },
-        {
-          period: 'Jul. 2025 — Aug. 2025',
-          title: 'Web Development Intern',
-          company: 'Librairie Sagesse',
-          place: 'Médenine, Tunisia',
-          text: 'Developed a store management web application in PHP, HTML, CSS, and JavaScript connected to MySQL with full CRUD operations.'
         }
       ]
     },
@@ -397,13 +383,6 @@ export const translations = {
           company: 'Saiket Systems',
           place: 'عن بعد · الهند',
           text: 'تحليل استكشافي للبيانات باستخدام Python وPandas ودراسة سلوك العملاء وتحويل النتائج إلى توصيات تجارية قابلة للتطبيق.'
-        },
-        {
-          period: 'جويلية 2025 — أوت 2025',
-          title: 'تربص في تطوير الويب',
-          company: 'مكتبة الحكمة',
-          place: 'مدنين، تونس',
-          text: 'تطوير تطبيق إدارة مبيعات ومخزون بالاعتماد على PHP وHTML وCSS وJavaScript مع قاعدة بيانات MySQL.'
         }
       ]
     },
