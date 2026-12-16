@@ -236,6 +236,33 @@ export const projects = {
   ],
   academiques: [
     {
+      title: 'DataAI – AI-Powered Data Analytics Platform',
+      meta: 'Projet académique',
+      description: "Conception et développement d'une plateforme intelligente d'analyse de données permettant d'automatiser le traitement des datasets, d'interagir avec les données en langage naturel et de générer des analyses et prédictions grâce à l'intelligence artificielle et au Machine Learning.",
+      tags: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'DuckDB', 'Streamlit', 'Plotly', 'Groq', 'Ollama'],
+      video: 'Data IA.mp4',
+      details: (
+        <div className="project-details">
+          <p>
+            Conception et développement d'une plateforme intelligente d'analyse de données permettant d'automatiser le traitement des datasets, d'interagir avec les données en langage naturel et de générer des analyses et prédictions grâce à l'intelligence artificielle et au Machine Learning.
+          </p>
+          <h4>Analyses et fonctionnalités</h4>
+          <ul>
+            <li><strong>Data Upload &amp; Cleaning :</strong> importation de datasets et nettoyage automatique des données (valeurs manquantes, doublons et valeurs aberrantes).</li>
+            <li><strong>Natural Language Data Analysis :</strong> interaction avec les datasets en langage naturel, avec génération dynamique de requêtes SQL grâce à DuckDB.</li>
+            <li><strong>Interactive Dashboards :</strong> création de visualisations interactives pour explorer les données et faciliter l'interprétation des résultats avec Plotly.</li>
+            <li><strong>Machine Learning :</strong> entraînement de modèles pour la classification, la régression, le clustering et la détection d'anomalies.</li>
+            <li><strong>AI Assistant :</strong> assistant intelligent permettant de poser des questions sur les données et d'obtenir des réponses basées sur leur contenu.</li>
+            <li><strong>AI Integration :</strong> intégration de Groq pour l'inférence rapide et d'Ollama pour l'exécution locale des modèles d'IA.</li>
+          </ul>
+          <div className="project-tech-env">
+            <strong>Environnement technique</strong>
+            <p>Python, Pandas, NumPy, Scikit-learn, DuckDB, Streamlit, Plotly, Groq, Ollama.</p>
+          </div>
+        </div>
+      )
+    },
+    {
       title: 'Analyse décisionnelle Power BI',
       meta: 'Projet académique',
       description: "Réalisation d'un projet académique de Business Intelligence visant à concevoir des tableaux de bord interactifs pour analyser des données et suivre les principaux indicateurs de performance.",
